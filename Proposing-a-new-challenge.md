@@ -13,7 +13,7 @@
 
 At the time of writing, the feature that allows credit attribution in the images has not been implemented yet. For that reason, we recommend using images licensed under [Creative Commons 0](https://creativecommons.org/publicdomain/zero/1.0/) or made by you yourself.
 
-The images must be PNG files with a size of 256x256 pixels, and should be as much compressed as possible. The name of the file indicates the order of the questions, being 1.png the image used for the first question and 2.png the image used for the second question.
+The images must be PNG files with a size of 256x256 pixels, and should be as much compressed as possible. The name of the file indicates the order of the questions, being `1.png` the image used for the first question and `2.png` the image used for the second question.
 
 > TIP: If you use GIMP for generating the images, every time you are about to export the image as PNG make sure to change its mode to Indexed (Image > Mode > Indexed...). Also, when the export prompt pops up, uncheck every option.
 
